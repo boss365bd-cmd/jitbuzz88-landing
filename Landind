@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jitbuzz88 — Official Login & App | jitbuzz88.com</title>
+  <meta name="description" content="Jitbuzz88.com – অফিসিয়াল গাইড। Jitbuzz login, app download, account tips এবং Bangladesh ব্যবহারকারীদের জন্য login সহায়তা।">
+  <style>
+    body{margin:0;font-family:sans-serif;background:#f8fbfa;color:#111;}
+    header{padding:20px;background:#0b6e4f;color:white;text-align:center;}
+    h1{margin:0;font-size:26px;}
+    .container{max-width:1000px;margin:auto;padding:20px;}
+    .cta-btn{background:#0b6e4f;color:white;padding:12px 20px;text-decoration:none;border-radius:8px;margin-top:10px;display:inline-block;}
+    .secondary-btn{border:2px solid #0b6e4f;color:#0b6e4f;padding:10px 18px;text-decoration:none;border-radius:8px;margin-left:8px;}
+    .features{display:flex;flex-wrap:wrap;gap:14px;margin-top:20px;}
+    .feature{flex:1 1 200px;background:white;padding:14px;border-radius:10px;box-shadow:0 4px 10px rgba(12,40,30,0.04);text-align:center;}
+    .feature h4{margin:8px 0;}
+    footer{text-align:center;color:#666;padding:20px;margin-top:30px;font-size:14px;}
+    @media(max-width:700px){.features{flex-direction:column;}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jitbuzz88.com – অফিসিয়াল Login & App</h1>
+  </header>
+  <div class="container">
+    <p>Jitbuzz88 এ নিরাপদে লগইন করুন এবং অফিসিয়াল অ্যাপ ডাউনলোড করুন। Bangladesh ব্যবহারকারীদের জন্য সহজ গাইড।</p>
+    <a href="https://jitbuzz88.com/jitbuzz-login" class="cta-btn">Login Now</a>
+    <a href="https://jitbuzz88.com/jitbuzz-app" class="secondary-btn">Download App</a>
+
+    <div class="features">
+      <div class="feature">
+        <h4>🔒 Secure Login</h4>
+        <p>Official link ও নিরাপদ লগইন গাইড।</p>
+      </div>
+      <div class="feature">
+        <h4>📱 App Download</h4>
+        <p>Android ও iOS অ্যাপ ডাউনলোডের ধাপ।</p>
+      </div>
+      <div class="feature">
+        <h4>💸 Payment Help</h4>
+        <p>Bkash, Nagad ইত্যাদির গাইড।</p>
+      </div>
+    </div>
+
+    <section style="margin-top:20px">
+      <h3>FAQ</h3>
+      <p><strong>প্রশ্ন:</strong> Jitbuzz অ্যাপ কিভাবে ডাউনলোড করব?</p>
+      <p><strong>উত্তর:</strong> আমাদের <a href="https://jitbuzz88.com/jitbuzz-app">App Guide</a> পেজে Android ও iOS ধাপ রয়েছে।</p>
+      <p><strong>প্রশ্ন:</strong> লগইন করতে পারছি না – কী করব?</p>
+      <p><strong>উত্তর:</strong> ব্রাউজার cache ক্লিয়ার করুন, সঠিক ইউজারনেম/পাসওয়ার্ড দিন অথবা <a href="https://jitbuzz88.com/contact">Contact Support</a> করুন।</p>
+    </section>
+  </div>
+  <footer>
+    © 2025 Jitbuzz88.com • Official Guide & Help • All rights reserved
+  </footer>
+</body>
+</html>
